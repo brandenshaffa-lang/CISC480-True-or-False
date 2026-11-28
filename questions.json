@@ -1,14 +1,14 @@
 {
     "Questions": [
         {
-            "Statement": "EXAMPLE ONLY: Replace this with a true or false statement.",
+            "Statement": "EXAMPLE: Replace with a true or false statement.",
             "Answer": true,
-            "Explanation": "EXAMPLE ONLY: Replace this with a short explanation shown after the player answers."
+            "Explanation": "EXAMPLE: Replace with a short explanation shown after the player answers."
         },
         {
-            "Statement": "EXAMPLE ONLY: A second statement that is false.",
+            "Statement": "EXAMPLE: A second statement that is false.",
             "Answer": false,
-            "Explanation": "EXAMPLE ONLY: Explain why it is false."
+            "Explanation": "EXAMPLE: Explain why it is false."
         }
     ]
 }

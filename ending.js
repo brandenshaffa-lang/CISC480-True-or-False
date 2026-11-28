@@ -14,7 +14,7 @@ function showEndingSummary(score, total) {
     `;
 }
 
-// TODO (ending owner): adjust cutoffs and wording
+// TODO: adjust cutoffs and wording
 function getComment(percent) {
     if (percent >= 67) return 'Great job! You know your sustainability facts.';
     if (percent >= 34) return 'Nice effort! Keep learning about sustainable actions.';
