@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sustainability True or False</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <main>
+        <header class="banner">
+            <h1 class="title">True or False</h1>
+            <!-- progress shown here, e.g. "Question 3 of 10" -->
+            <p id="progress"></p>
+            <div class="text-container">
+                <p id="statement"></p>
+            </div>
+        </header>
+
+        <section class="choice-container">
+            <button id="true-btn" class="choice-btn">True</button>
+            <button id="false-btn" class="choice-btn">False</button>
+        </section>
+
+        <!-- Feedback popup shown after each answer -->
+        <dialog id="feedback">
+            <p id="result"></p>
+            <p id="explanation"></p>
+            <button id="next-btn" class="choice-btn">Next</button>
+        </dialog>
+    </main>
+
+    <!-- Order matters: ending.js first so game.js can call showEndingSummary -->
+    <script src="ending.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* STYLES
+   Uses the same palette as game 1 so both games match.
+   Visuals owner: add fonts in /fonts and backgrounds in /images. */
+
+:root {
+    --palette-white: #FFFFFF;
+    --palette-black: #000000;
+    --palette-green: #4c9c2e;
+    --palette-purple: #510c76;
+    --palette-light-gray: #dddedf;
+    --palette-dark-gray: #b2b5b7;
+
+    --semi-transparent-background: color-mix(in srgb, var(--palette-white) 75%, transparent);
+    --modal-background: color-mix(in srgb, var(--palette-black) 60%, transparent);
+    --border-shadow: 0 4px 8px color-mix(in srgb, var(--palette-white) 50%, var(--palette-black));
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+    background-color: var(--palette-light-gray);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.banner {
+    background-color: var(--semi-transparent-background);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 25px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    width: 100%;
+}
+
+.title {
+    color: var(--palette-green);
+    font-size: 18pt;
+}
+
+.text-container {
+    background-color: var(--palette-white);
+    width: 95%;
+    border-radius: 15px;
+    font-size: 18pt;
+    text-align: left;
+    box-shadow: var(--border-shadow);
+    padding: 10px 25px;
+}
+
+.choice-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--semi-transparent-background);
+    border-radius: 15px;
+    margin-bottom: 25px;
+    width: 95%;
+    gap: 20px;
+    padding: 20px;
+}
+
+.choice-btn {
+    background-color: var(--palette-white);
+    width: 100%;
+    min-height: 100px;
+    cursor: pointer;
+    font: inherit;
+    border: none;
+    border-radius: 15px;
+    font-size: 16pt;
+    padding: 10px 25px;
+    box-shadow: var(--border-shadow);
+}
+
+dialog {
+    background-color: var(--palette-white);
+    border: none;
+    border-radius: 15px;
+    font-size: 16pt;
+    width: 95%;
+}
+
+dialog::backdrop {
+    background-color: var(--modal-background);
+}
+
+#next-btn {
+    width: auto;
+    min-height: 0;
+    padding: 8px 12px;
+}
+
+#ending-screen {
+    padding: 20px;
+}
