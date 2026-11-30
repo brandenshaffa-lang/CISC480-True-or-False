@@ -1,5 +1,21 @@
-/* STYLES
-   TODO: add fonts in /fonts and backgrounds in /images. */
+@font-face {
+    font-family: 'Avenir';
+    src: url("fonts/AvenirNextRegular.woff2") format("woff2");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Avenir';
+    src: url("fonts/AvenirNextBold.woff2") format("woff2");
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'Avenir';
+    src: url("fonts/AvenirNextDemi.woff2") format("woff2");
+    font-weight: 600;
+}
+
 
 :root {
     --palette-white: #FFFFFF;
@@ -15,14 +31,15 @@
 }
 
 body {
-    margin: 0;
+    box-sizing: border-box;
     padding: 0;
-    font-family: system-ui, sans-serif;
-    background-color: var(--palette-light-gray);
+    margin: 0;
+    font-family: 'Avenir';
+    background-image: url("images/background1.jpg");
+    background-attachment: fixed;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
 }
 
 main {
@@ -83,6 +100,18 @@ main {
     font-size: 16pt;
     padding: 10px 25px;
     box-shadow: var(--border-shadow);
+    transition: all 0.15s ease;
+}
+
+.choice-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 5px 12px color-mix(in srgb, var(--palette-white) 50%, var(--palette-black));;
+}
+
+.choice-btn:active {
+    transition: none;
+    transform: translateY(1px);
+    box-shadow: var(--border-shadow);
 }
 
 dialog {
@@ -106,3 +135,4 @@ dialog::backdrop {
 #ending-screen {
     padding: 20px;
 }
+
